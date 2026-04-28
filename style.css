@@ -1,0 +1,87 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+header, footer{
+    background-color: #1ab51d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav{
+    background-color: #21c600;
+    padding: 10px;
+}
+
+nav ul {
+    list-style-type: none; /* Menghilangkan titik sesuai soal */
+    display: flex;         /* Cara paling gampang buat menyamping */
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.container {
+    display: flex; /* Biar main dan side jejeran */
+}
+
+main {
+    width: 70%;     /*Lebar 70% sesuai soal */
+    padding: 20px;  /*Padding 20px sesuai soal */
+    background-color: white; /* Biar kelihatan bedanya */
+}
+
+aside {
+    width: 30%;     /* Lebar 30% sesuai soal */
+    padding: 20px;  /* Padding 20px sesuai soal */
+    background-color: #e0e0e0;
+}
+
+.container {
+    display: flex;
+    max-width: 1000px; /* Batasi Lebar Maksimalnya */
+    margin: 0 auto;    /* Ini rumus biar kotaknya di tengah-tengah layar */
+    background-color: white;
+}
+
+header {
+    background-color: #1aab39; /* Warna biru gelap sesuai soal [cite: 51] */
+    color: white;              /* Warna teks putih sesuai soal [cite: 51] */
+    padding: 30px;             /* Kasih ruang biar gak sesak */
+    
+    /* INI KUNCINYA BIAR DI TENGAH */
+    text-align: center;        
+}
+
+in {
+    width: 70%;
+    padding: 20%;
+    background-color: #f9f9f9; /* Warna abu-abu tipis biar beda sama main */
+    border-left: 1px solid #ddd;/*Kasih Garis pembatas tipis di kiri */
+
+}
+
+nav ul {
+    display: flex;           /* 1. Aktifkan mode flexbox biar bisa diatur posisinya [cite: 55, 57] */
+    justify-content: center; /* 2. INI KUNCINYA! Perintah ini buat semua isi ul lari ke tengah */
+    list-style-type: none;   /* 3. Hilangkan titik (bullet) sesuai perintah soal [cite: 57] */
+    margin: 0;
+    padding: 10px;
+}
+
+nav ul li {
+    margin: 0 15px;          /* 4. Kasih jarak antar tulisan biar gak dempet-dempet */
+}
+
+nav ul li a {
+    color: white;            /* 5. Warna teks link jadi putih sesuai soal [cite: 51] */
+    text-decoration: none;   /* 6. Biar garis bawahnya hilang, biar bersih */
+}
